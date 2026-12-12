@@ -12,8 +12,8 @@ window.WEDDING = {
   "eventStart": "2027-01-09T16:00:00+07:00",
   "eventEnd": "2027-01-09T20:00:00+07:00",
   "eventTitle": "Wedding of Vanndara & Sreyneang",
-  "guestEndpoint": "guest.php",
-  "messageEndpoint": "messages.php",
+  "guestEndpoint": "/api/guest",
+  "messageEndpoint": "/api/messages",
   "albums": [
     {
       "photos": [

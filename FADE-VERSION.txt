@@ -1,1 +1,1 @@
-V20: sample album first; high-resolution unframed photos; exact navigation and foreground artwork; guest wishes font. V19 opening flow retained.
+V28: new compressed V4 intro and first-second poster; V27 font and Vercel APIs; all V25 invitation layout and wishes scrolling retained.
