@@ -9,7 +9,7 @@ window.WEDDING = {
   "guestNameAt": 15.6,
   "guestTypingSeconds": 1.65,
   "skipAt": 18.0,
-  "eventStart": "2027-01-09T16:00:00+07:00",
+  "eventStart": "2027-01-09T17:00:00+07:00",
   "eventEnd": "2027-01-09T20:00:00+07:00",
   "eventTitle": "Wedding of Vanndara & Sreyneang",
   "guestEndpoint": "/api/guest",
